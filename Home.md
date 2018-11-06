@@ -1,3 +1,9 @@
-Welcome to the FindYourPet wiki!
+# Running the FindYourPet App!!
 
-`/api/auth/login`
+## To run the frontend server:
+- Make sure the branch is updated
+    - `git pull`
+- Install potential new node dependencies
+    - `npm install`
+- Start the server
+    - `npm start`
