@@ -1,6 +1,6 @@
 # Running the FindYourPet App!!
 
-## To run the frontend server:
+## Do this in both the frontend and backend folder:
 - Make sure the branch is updated
     - `git pull`
 - Install potential new node dependencies
