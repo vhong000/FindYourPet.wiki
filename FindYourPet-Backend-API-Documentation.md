@@ -84,7 +84,8 @@ Status: 200
 [Pet.model]
 ```
 
-**URL:** `GET /api/pet/user/:user`
+**URL:**
+`GET /api/pet/user/:user_id`
 
 **Response**
 ```
