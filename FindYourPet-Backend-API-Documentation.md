@@ -104,3 +104,13 @@ Status: 200
 	userId: INTEGER
 }]
 ```
+
+**URL:**
+`GET /api/pet/user/:user`
+
+**Response**
+```
+Status: 200
+---
+[Pet.model]
+```
