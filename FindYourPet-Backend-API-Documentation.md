@@ -2,10 +2,7 @@
 
 ## Authentication
 
-**URL**
-```
-POST /api/auth/register
-```
+**URL:** ` POST /api/auth/register `
 
 **Request**
 ``` 
@@ -26,10 +23,7 @@ Status: 200
 { msg: "user created" }
 ```
 
-**URL**
-```
-POST /api/auth/login
-```
+**URL:** ` POST /api/auth/login `
 
 **Request**
 ```
@@ -56,10 +50,7 @@ Status: 200
 
 ## Pets
 
-**URL**
-```
-POST /api/pet
-```
+**URL:** ` POST /api/pet `
 
 **Request**
 ```
@@ -84,29 +75,16 @@ Status: 200
 { msg: "pet posted" }
 ```
 
-**URL**
-```
-GET /api/pet
-```
+**URL** ` GET /api/pet `
 
 **Response**
 ```
 Status: 200
 ---
-[{
-	id: INTEGER,
-	species: STRING,
-	breed: STRING,
-	name: STRING,
-	dob: STRING,
-	description: STRING,
-	gender: STRING,
-	userId: INTEGER
-}]
+[Pet.model]
 ```
 
-**URL:**
-`GET /api/pet/user/:user`
+**URL:** `GET /api/pet/user/:user`
 
 **Response**
 ```
