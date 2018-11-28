@@ -106,7 +106,7 @@ Status: 200
 ```
 
 **URL:**
-`GET /api/pet/user/:user`
+`GET /api/pet/user/:user_id`
 
 **Response**
 ```
