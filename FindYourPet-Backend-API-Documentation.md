@@ -4,6 +4,8 @@
 
 **URL:** ` POST /api/auth/register `
 
+Registers a user
+
 **Request**
 ``` 
 header: {
@@ -12,7 +14,13 @@ header: {
 body: {
 	email: STRING,
 	firstName: STRING,
-	lastName: STRING
+	lastName: STRING,
+	address: STRING,
+	city: STRING,
+	state: STRING,
+	zipcode: STRING,
+	phoneNumber: STRING,
+	password: STRING
 }
 ```
 
@@ -24,6 +32,8 @@ Status: 200
 ```
 
 **URL:** ` POST /api/auth/login `
+
+Login for user
 
 **Request**
 ```
@@ -45,6 +55,11 @@ Status: 200
 	firstName: STRING,
 	lastName: STRING,
 	email: STRING
+	address: STRING,
+	city: STRING,
+	state: STRING,
+	zipcode: STRING,
+	phoneNumber: STRING,
 }
 ```
 
@@ -52,13 +67,14 @@ Status: 200
 
 **URL:** ` POST /api/pet `
 
+Post a Pet
+
 **Request**
 ```
 header: {
 	content-type: application/json
 }
 body: {
-	user_id: INTEGER,
 	species: STRING,
 	breed: STRING,
 	name: STRING,
@@ -77,6 +93,8 @@ Status: 200
 
 **URL** ` GET /api/pet `
 
+Get all available pets
+
 **Response**
 ```
 Status: 200
@@ -88,6 +106,40 @@ Status: 200
 `GET /api/pet/user/:user_id`
 
 **Response**
+```
+Status: 200
+---
+[Pet.model]
+```
+
+# Users
+
+**URL** ` POST /api/user/interested `
+
+Post for being interested in pet
+
+**Request**
+```
+header: {
+	content-type: application/json
+}
+body: {
+	petId: INTEGER
+}
+```
+
+**Response**
+```
+Status: 200
+---
+{ msg: "requested interest" }
+```
+
+**URL** ` GET /api/user/interested `
+
+Get all interested pets
+
+**Request**
 ```
 Status: 200
 ---
