@@ -124,6 +124,17 @@ Status: 200
 [Pet.model]
 ```
 
+**URL** `GET /api/pet/owner/:pet_id`
+
+Get owner of pet
+
+**Response**
+```
+Status: 200
+---
+User.model
+```
+
 # Users
 
 **URL** ` POST /api/user/interested `
@@ -155,7 +166,6 @@ Status: 404
 Unauthorized
 ```
 
-
 **URL** ` GET /api/user/interested `
 
 Get all interested pets
@@ -165,6 +175,21 @@ Get all interested pets
 Status: 200
 ---
 [Pet.model]
+
+Status: 404
+---
+Unauthorized
+```
+
+**URL** ` GET /api/user/interested/:pet_id`
+
+Get all users interested in pet
+
+**Request**
+```
+Status: 200
+---
+[User.model]
 
 Status: 404
 ---
