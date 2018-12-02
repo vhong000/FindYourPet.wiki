@@ -130,10 +130,19 @@ body: {
 
 **Response**
 ```
-Status: 200
+Status: 200 OK
 ---
 { msg: "requested interest" }
+
+Status: 400
+---
+Pet belongs to user
+
+Status: 404
+---
+Unauthorized
 ```
+
 
 **URL** ` GET /api/user/interested `
 
@@ -144,4 +153,8 @@ Get all interested pets
 Status: 200
 ---
 [Pet.model]
+
+Status: 404
+---
+Unauthorized
 ```
