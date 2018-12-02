@@ -102,8 +102,20 @@ Status: 200
 [Pet.model]
 ```
 
-**URL:**
-`GET /api/pet/user/:user_id`
+**URL:** `GET /api/pet/user/:user_id`
+
+Get pets by User Id
+
+**Response**
+```
+Status: 200
+---
+[Pet.model]
+```
+
+**URL** `GET /api/pet/zipcode/:zipcode`
+
+Get pets by zipcode
 
 **Response**
 ```
