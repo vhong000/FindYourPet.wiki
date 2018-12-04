@@ -102,9 +102,9 @@ Status: 200
 [Pet.model]
 ```
 
-**URL:** `GET /api/pet/user/:user_id`
+**URL:** `GET /api/pet/user`
 
-Get pets by User Id
+Get current user pets
 
 **Response**
 ```
@@ -168,9 +168,9 @@ Unauthorized
 
 **URL** ` GET /api/user/interested `
 
-Get all interested pets
+Get all current user's interested pets
 
-**Request**
+**Response**
 ```
 Status: 200
 ---
@@ -185,13 +185,28 @@ Unauthorized
 
 Get all users interested in pet
 
-**Request**
+**Response**
 ```
 Status: 200
 ---
 [User.model]
 
 Status: 404
+---
+Unauthorized
+```
+
+**URL** `DELETE /api/user/remove/:pet_id`
+
+Remove pet from database
+
+**Response**
+```
+Status: 200
+---
+{ msg: "pet removed from db" }
+
+Status: 404/400
 ---
 Unauthorized
 ```
