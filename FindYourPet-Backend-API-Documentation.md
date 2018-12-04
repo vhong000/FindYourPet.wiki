@@ -102,6 +102,17 @@ Status: 200
 [Pet.model]
 ```
 
+**URL** `GET /api/pet/:pet_id`
+
+Get pet by id
+
+**Response**
+```
+Status: 200
+---
+{Pet.model}
+```
+
 **URL:** `GET /api/pet/user`
 
 Get current user pets
@@ -132,7 +143,7 @@ Get owner of pet
 ```
 Status: 200
 ---
-User.model
+{User.model}
 ```
 
 # Users
